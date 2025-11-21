@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>GAME PACMAN</h1>
+    <div class="game-container">
+
+        <div class="game-info">
+            <div>score : <span id="score">0</span></div>
+            <div>nyawa : <span id="lives">3</span></div>
+
+        </div>
+
+        <div id="game-board"></div>
+        <div class="control">
+            <button id="start-btn">start game</button>
+            <button id="reset-btn">reset game</button>
+
+        </div>
+
+    </div>
+
+    <div id="game-over" class="game-over">
+        <h2>Game over</h2>
+        <p>skor akhir : <span id="final-score"></span></p>
+        <button id="restart-btn"></button>
+        
+    </div>
+    
+    
+    <div id="game-won" class="game-won">
+        <h2>Game over</h2>
+        <p>skor akhir : <span id="final-score"></span></p>
+        <button id="play-again-btn">main lagi</button>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
